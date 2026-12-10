@@ -74,7 +74,7 @@ const MODEL_MAPPING = {
   'gemini-turbo?': 'abacusai/dracarys-llama-3.1-70b-instruct',
   'gpt-3.5o': 'nvidia/nemotron-mini-4b-instruct',
   'gpt-4-flash': 'deepseek-ai/deepseek-v4-flash-0731',
-  'mistral': 'mistralai/mistral-large-3-675b-instruct-2512',
+  'mistral': 'mistralai/mistral-large-4-1t-a52b',
   'mistral-turbo': 'mistralai/mistral-medium-3.5-128b',
   'mistral-pro': 'mistralai/mistral-small-4-119b-2603',
   'mistral-nemo': 'mistralai/mistral-nemotron',
